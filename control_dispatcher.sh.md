@@ -53,6 +53,4 @@ then
 else
   echo `date +"%Y-%m-%d %H:%M:%S"` "当前ip和dispatcherid未找到匹配服务，请重新配置control_dispatcher.conf" | tee -a $logfile
   exit -1
-fi`
-
-`
+fi
